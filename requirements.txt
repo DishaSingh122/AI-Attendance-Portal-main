@@ -1,0 +1,19 @@
+# utilities
+numpy
+pandas
+
+#Face recoginition
+scikit-learn
+dlib-bin # give the face in the vector form
+
+# dlib-20.0.99-cp313-cp313-win_amd64.whl   
+git+https://github.com/ageitgey/face_recognition_models #use the github repo file model for the face recoginition
+setuptools<70.0.0
+
+supabase # give the 1 or 2 GB of free database storage
+bcrypt #give the hashing methods
+
+segno #create the QR code
+pillow #image preprocessing me help karta
+
+streamlit #frontend library
